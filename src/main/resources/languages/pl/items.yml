@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Zmienia kurczaka w przenośny przedmiot.'
-  name: '&aSiatka na kurczaki'
+  name: 'Siatka na kurczaki'
   type:
   - '&7&oNarzędzie'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Pozwala kurczakom produkować surowce.'
-  name: '&eKomora pobudzania'
+  name: 'Komora pobudzania'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Pozwala kurczakom produkować surowce szybciej.'
-  name: '&eWzmocniona komora pobudzania'
+  name: 'Wzmocniona komora pobudzania'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Pozwala kurczakom produkować surowce znacznie szybciej.'
-  name: '&eOstateczna komora pobudzania'
+  name: 'Ostateczna komora pobudzania'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Określa genotyp kurczaka.'
-  name: '&eSekwencer genetyczny'
+  name: 'Sekwencer genetyczny'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Może wychowywać pisklęta na nasionach pszenicy.'
-  name: '&eKomora wzrostu'
+  name: 'Komora wzrostu'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Zawiera lawę.'
-  name: '&cJajo lawy'
+  name: 'Jajo lawy'
   type:
   - '&7&oSurowiec'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Kurczak w przenośnej formie.'
-  name: '&bKieszonkowy kurczak'
+  name: 'Kieszonkowy kurczak'
   type:
   - '&7&oSurowiec'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Może przechowywać kurczaki.'
-  name: '&ePrywatny kurnik'
+  name: 'Prywatny kurnik'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Może leczyć kurczaki.'
-  name: '&eKomora regeneracji'
+  name: 'Komora regeneracji'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Zawiera wodę.'
-  name: '&9Jajo wody'
+  name: 'Jajo wody'
   type:
   - '&7&oSurowiec'
   usage:

@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Maakt een kip draagbaar.'
-  name: '&aKippennet'
+  name: 'Kippennet'
   type:
   - '&7&oGereedschap'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Stelt kippen in staat grondstoffen te produceren.'
-  name: '&eExcitatiekamer'
+  name: 'Excitatiekamer'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Stelt kippen in staat sneller grondstoffen te produceren.'
-  name: '&eVersterkte excitatiekamer'
+  name: 'Versterkte excitatiekamer'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Stelt kippen in staat veel sneller grondstoffen te produceren.'
-  name: '&eUltieme excitatiekamer'
+  name: 'Ultieme excitatiekamer'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Bepaalt het genotype van een kip.'
-  name: '&eGenetische sequencer'
+  name: 'Genetische sequencer'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Kan kuikens grootbrengen met tarwezaden.'
-  name: '&eGroeikamer'
+  name: 'Groeikamer'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Bevat lava.'
-  name: '&cLava-ei'
+  name: 'Lava-ei'
   type:
   - '&7&oGrondstof'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Een kip, draagbaar gemaakt.'
-  name: '&bZakkip'
+  name: 'Zakkip'
   type:
   - '&7&oGrondstof'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Kan kippen opslaan.'
-  name: '&ePrivéhok'
+  name: 'Privéhok'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Kan kippen genezen.'
-  name: '&eHerstelkamer'
+  name: 'Herstelkamer'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Bevat water.'
-  name: '&9Waterei'
+  name: 'Waterei'
   type:
   - '&7&oGrondstof'
   usage:

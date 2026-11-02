@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Κάνει ένα κοτόπουλο φορητό.'
-  name: '&aΑπόχη Κοτόπουλων'
+  name: 'Απόχη Κοτόπουλων'
   type:
   - '&7&oΕργαλείο'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Επιτρέπει στα κοτόπουλα να παράγουν πόρους.'
-  name: '&eΘάλαμος Διέγερσης'
+  name: 'Θάλαμος Διέγερσης'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Επιτρέπει στα κοτόπουλα να παράγουν πόρους γρηγορότερα.'
-  name: '&eΕνισχυμένος Θάλαμος Διέγερσης'
+  name: 'Ενισχυμένος Θάλαμος Διέγερσης'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Επιτρέπει στα κοτόπουλα να παράγουν πόρους πολύ γρηγορότερα.'
-  name: '&eΑπόλυτος Θάλαμος Διέγερσης'
+  name: 'Απόλυτος Θάλαμος Διέγερσης'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Προσδιορίζει τον γονότυπο ενός κοτόπουλου.'
-  name: '&eΓενετικός Αλληλουχητής'
+  name: 'Γενετικός Αλληλουχητής'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Μπορεί να μεγαλώνει κοτοπουλάκια με σπόρους σιταριού.'
-  name: '&eΘάλαμος Ανάπτυξης'
+  name: 'Θάλαμος Ανάπτυξης'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Περιέχει λάβα.'
-  name: '&cΑυγό Λάβας'
+  name: 'Αυγό Λάβας'
   type:
   - '&7&oΠόρος'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Ένα κοτόπουλο, φορητό.'
-  name: '&bΚοτόπουλο Τσέπης'
+  name: 'Κοτόπουλο Τσέπης'
   type:
   - '&7&oΠόρος'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Μπορεί να αποθηκεύει κοτόπουλα.'
-  name: '&eΙδιωτικό Κοτέτσι'
+  name: 'Ιδιωτικό Κοτέτσι'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Μπορεί να θεραπεύει κοτόπουλα.'
-  name: '&eΘάλαμος Αποκατάστασης'
+  name: 'Θάλαμος Αποκατάστασης'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Περιέχει νερό.'
-  name: '&9Αυγό Νερού'
+  name: 'Αυγό Νερού'
   type:
   - '&7&oΠόρος'
   usage:

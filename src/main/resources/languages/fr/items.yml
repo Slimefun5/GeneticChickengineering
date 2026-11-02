@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Rend un poulet portable.'
-  name: '&aFilet à poulets'
+  name: 'Filet à poulets'
   type:
   - '&7&oOutil'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Permet aux poulets de produire des ressources.'
-  name: '&eChambre d''excitation'
+  name: 'Chambre d''excitation'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Permet aux poulets de produire des ressources plus vite.'
-  name: '&eChambre d''excitation améliorée'
+  name: 'Chambre d''excitation améliorée'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Permet aux poulets de produire des ressources bien plus vite.'
-  name: '&eChambre d''excitation ultime'
+  name: 'Chambre d''excitation ultime'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Détermine le génotype d''un poulet.'
-  name: '&eSéquenceur génétique'
+  name: 'Séquenceur génétique'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Peut élever des poussins avec des graines de blé.'
-  name: '&eChambre de croissance'
+  name: 'Chambre de croissance'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Contient de la lave.'
-  name: '&cŒuf de lave'
+  name: 'Œuf de lave'
   type:
   - '&7&oRessource'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Un poulet, rendu portable.'
-  name: '&bPoulet de poche'
+  name: 'Poulet de poche'
   type:
   - '&7&oRessource'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Peut stocker des poulets.'
-  name: '&ePoulailler privé'
+  name: 'Poulailler privé'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Peut soigner les poulets.'
-  name: '&eChambre de restauration'
+  name: 'Chambre de restauration'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Contient de l''eau.'
-  name: '&9Œuf d''eau'
+  name: 'Œuf d''eau'
   type:
   - '&7&oRessource'
   usage:

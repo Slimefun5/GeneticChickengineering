@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7הופכת עוף לנייד.'
-  name: '&aרשת עופות'
+  name: 'רשת עופות'
   type:
   - '&7&oכלי'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7מאפשר לעופות לייצר משאבים.'
-  name: '&eחדר עירור'
+  name: 'חדר עירור'
   stats:
   - '&8⇨ &e⚡ &710 J/שנייה'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7מאפשר לעופות לייצר משאבים מהר יותר.'
-  name: '&eחדר עירור מוגבר'
+  name: 'חדר עירור מוגבר'
   stats:
   - '&8⇨ &e⚡ &715 J/שנייה'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7מאפשר לעופות לייצר משאבים מהר בהרבה.'
-  name: '&eחדר עירור מושלם'
+  name: 'חדר עירור מושלם'
   stats:
   - '&8⇨ &e⚡ &7100 J/שנייה'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7קובע את הגנוטיפ של העוף.'
-  name: '&eמרצף גנטי'
+  name: 'מרצף גנטי'
   stats:
   - '&8⇨ &e⚡ &76 J/שנייה'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7יכול לגדל אפרוחים בעזרת זרעי חיטה.'
-  name: '&eחדר גדילה'
+  name: 'חדר גדילה'
   stats:
   - '&8⇨ &e⚡ &720 J/שנייה'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7מכילה לבה.'
-  name: '&cביצת לבה'
+  name: 'ביצת לבה'
   type:
   - '&7&oמשאב'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7עוף, שהפך לנייד.'
-  name: '&bעוף כיס'
+  name: 'עוף כיס'
   type:
   - '&7&oמשאב'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7יכול לאחסן עופות.'
-  name: '&eלול פרטי'
+  name: 'לול פרטי'
   stats:
   - '&8⇨ &e⚡ &72 J/שנייה'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7יכול לרפא עופות.'
-  name: '&eחדר שיקום'
+  name: 'חדר שיקום'
   stats:
   - '&8⇨ &e⚡ &74 J/שנייה'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7מכילה מים.'
-  name: '&9ביצת מים'
+  name: 'ביצת מים'
   type:
   - '&7&oמשאב'
   usage:

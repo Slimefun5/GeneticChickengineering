@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Чини кокошку преносивом.'
-  name: '&aМрежа за кокошке'
+  name: 'Мрежа за кокошке'
   type:
   - '&7&oАлат'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Омогућава кокошкама да производе ресурсе.'
-  name: '&eКомора за побуђивање'
+  name: 'Комора за побуђивање'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Омогућава кокошкама да брже производе ресурсе.'
-  name: '&eПојачана комора за побуђивање'
+  name: 'Појачана комора за побуђивање'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Омогућава кокошкама да много брже производе ресурсе.'
-  name: '&eСавршена комора за побуђивање'
+  name: 'Савршена комора за побуђивање'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Одређује генотип кокошке.'
-  name: '&eГенетски секвенцер'
+  name: 'Генетски секвенцер'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Може да одгаја пилиће помоћу семена пшенице.'
-  name: '&eКомора за раст'
+  name: 'Комора за раст'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Садржи лаву.'
-  name: '&cЈаје са лавом'
+  name: 'Јаје са лавом'
   type:
   - '&7&oРесурс'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Кокошка, учињена преносивом.'
-  name: '&bЏепна кокошка'
+  name: 'Џепна кокошка'
   type:
   - '&7&oРесурс'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Може да чува кокошке.'
-  name: '&eПриватни кокошињац'
+  name: 'Приватни кокошињац'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Може да лечи кокошке.'
-  name: '&eКомора за опоравак'
+  name: 'Комора за опоравак'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Садржи воду.'
-  name: '&9Јаје са водом'
+  name: 'Јаје са водом'
   type:
   - '&7&oРесурс'
   usage:

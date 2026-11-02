@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Maak ''n hoender draagbaar.'
-  name: '&aHoendernet'
+  name: 'Hoendernet'
   type:
   - '&7&oGereedskap'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Stel hoenders in staat om hulpbronne te produseer.'
-  name: '&eOpwekkingskamer'
+  name: 'Opwekkingskamer'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Stel hoenders in staat om hulpbronne vinniger te produseer.'
-  name: '&eVersterkte Opwekkingskamer'
+  name: 'Versterkte Opwekkingskamer'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Stel hoenders in staat om hulpbronne baie vinniger te produseer.'
-  name: '&eUiterste Opwekkingskamer'
+  name: 'Uiterste Opwekkingskamer'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Bepaal ''n hoender se genotipe.'
-  name: '&eGenetiese Volgordebepaler'
+  name: 'Genetiese Volgordebepaler'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Kan kuikens met koringsaad grootmaak.'
-  name: '&eGroeikamer'
+  name: 'Groeikamer'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Bevat lawa.'
-  name: '&cLawa-eier'
+  name: 'Lawa-eier'
   type:
   - '&7&oHulpbron'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7''n Hoender, draagbaar gemaak.'
-  name: '&bSakhoender'
+  name: 'Sakhoender'
   type:
   - '&7&oHulpbron'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Kan hoenders stoor.'
-  name: '&ePrivaat Hoenderhok'
+  name: 'Privaat Hoenderhok'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Kan hoenders genees.'
-  name: '&eHerstelkamer'
+  name: 'Herstelkamer'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Bevat water.'
-  name: '&9Watereier'
+  name: 'Watereier'
   type:
   - '&7&oHulpbron'
   usage:

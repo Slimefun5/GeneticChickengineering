@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Ginagawang portable ang manok.'
-  name: '&aLambat ng Manok'
+  name: 'Lambat ng Manok'
   type:
   - '&7&oKasangkapan'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Nagbibigay-daan sa mga manok na gumawa ng mga yaman.'
-  name: '&eSilid ng Pagpapasigla'
+  name: 'Silid ng Pagpapasigla'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Nagbibigay-daan sa mga manok na gumawa ng mga yaman nang mas mabilis.'
-  name: '&ePinalakas na Silid ng Pagpapasigla'
+  name: 'Pinalakas na Silid ng Pagpapasigla'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Nagbibigay-daan sa mga manok na gumawa ng mga yaman nang higit na mabilis.'
-  name: '&ePinakahusay na Silid ng Pagpapasigla'
+  name: 'Pinakahusay na Silid ng Pagpapasigla'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Tinutukoy ang henotipo ng manok.'
-  name: '&eGenetikong Sekwensiyador'
+  name: 'Genetikong Sekwensiyador'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Nakakapagpalaki ng mga sisiw sa binhi ng trigo.'
-  name: '&eSilid ng Pagtubo'
+  name: 'Silid ng Pagtubo'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Naglalaman ng lava.'
-  name: '&cItlog ng Lava'
+  name: 'Itlog ng Lava'
   type:
   - '&7&oRekurso'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Isang manok, ginawang portable.'
-  name: '&bManok sa Bulsa'
+  name: 'Manok sa Bulsa'
   type:
   - '&7&oRekurso'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Nakakapag-imbak ng mga manok.'
-  name: '&ePribadong Kulungan ng Manok'
+  name: 'Pribadong Kulungan ng Manok'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Nakakapagpagaling ng mga manok.'
-  name: '&eSilid ng Pagpapagaling'
+  name: 'Silid ng Pagpapagaling'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Naglalaman ng tubig.'
-  name: '&9Itlog ng Tubig'
+  name: 'Itlog ng Tubig'
   type:
   - '&7&oRekurso'
   usage:

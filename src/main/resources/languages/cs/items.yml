@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Udělá z kuřete přenosný předmět.'
-  name: '&aSíť na kuřata'
+  name: 'Síť na kuřata'
   type:
   - '&7&oNástroj'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Umožní kuřatům produkovat suroviny.'
-  name: '&eExcitační komora'
+  name: 'Excitační komora'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Umožní kuřatům produkovat suroviny rychleji.'
-  name: '&eZesílená excitační komora'
+  name: 'Zesílená excitační komora'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Umožní kuřatům produkovat suroviny mnohem rychleji.'
-  name: '&eDokonalá excitační komora'
+  name: 'Dokonalá excitační komora'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Určí genotyp kuřete.'
-  name: '&eGenetický sekvenátor'
+  name: 'Genetický sekvenátor'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Odchová kuřata pomocí pšeničných semen.'
-  name: '&eRůstová komora'
+  name: 'Růstová komora'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Obsahuje lávu.'
-  name: '&cLávové vejce'
+  name: 'Lávové vejce'
   type:
   - '&7&oSurovina'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Kuře upravené k přenášení.'
-  name: '&bKapesní kuře'
+  name: 'Kapesní kuře'
   type:
   - '&7&oSurovina'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Dokáže ukládat kuřata.'
-  name: '&eSoukromý kurník'
+  name: 'Soukromý kurník'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Dokáže léčit kuřata.'
-  name: '&eObnovovací komora'
+  name: 'Obnovovací komora'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Obsahuje vodu.'
-  name: '&9Vodní vejce'
+  name: 'Vodní vejce'
   type:
   - '&7&oSurovina'
   usage:

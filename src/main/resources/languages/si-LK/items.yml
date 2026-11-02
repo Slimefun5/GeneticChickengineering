@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7කුකුළෙකු අතේ ගෙනයන ලෙස සාදයි.'
-  name: '&aකුකුළු දැල'
+  name: 'කුකුළු දැල'
   type:
   - '&7&oමෙවලම'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7කුකුළන්ට සම්පත් නිපදවීමට හැකියාව දෙයි.'
-  name: '&eඋත්තේජන කුටිය'
+  name: 'උත්තේජන කුටිය'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7කුකුළන්ට සම්පත් වේගයෙන් නිපදවීමට හැකියාව දෙයි.'
-  name: '&eවර්ධිත උත්තේජන කුටිය'
+  name: 'වර්ධිත උත්තේජන කුටිය'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7කුකුළන්ට සම්පත් බොහෝ වේගයෙන් නිපදවීමට හැකියාව දෙයි.'
-  name: '&eපරම උත්තේජන කුටිය'
+  name: 'පරම උත්තේජන කුටිය'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7කුකුළෙකුගේ ජාන වර්ගය තීරණය කරයි.'
-  name: '&eජාන අනුක්‍රමකය'
+  name: 'ජාන අනුක්‍රමකය'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7තිරිඟු බීජ සමඟ කුකුළු පැටවුන් හදාගත හැක.'
-  name: '&eවර්ධන කුටිය'
+  name: 'වර්ධන කුටිය'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7ලාවා අඩංගු වේ.'
-  name: '&cලාවා බිත්තරය'
+  name: 'ලාවා බිත්තරය'
   type:
   - '&7&oසම්පත'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7අතේ ගෙනයන ලෙස සාදන ලද කුකුළෙක්.'
-  name: '&bසාක්කු කුකුළා'
+  name: 'සාක්කු කුකුළා'
   type:
   - '&7&oසම්පත'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7කුකුළන් ගබඩා කළ හැක.'
-  name: '&eපෞද්ගලික කුකුළු කූඩුව'
+  name: 'පෞද්ගලික කුකුළු කූඩුව'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7කුකුළන් සුව කළ හැක.'
-  name: '&eයථා කිරීමේ කුටිය'
+  name: 'යථා කිරීමේ කුටිය'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7ජලය අඩංගු වේ.'
-  name: '&9ජල බිත්තරය'
+  name: 'ජල බිත්තරය'
   type:
   - '&7&oසම්පත'
   usage:

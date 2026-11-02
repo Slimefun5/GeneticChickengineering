@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Membuat seekor ayam menjadi portabel.'
-  name: '&aJaring Ayam'
+  name: 'Jaring Ayam'
   type:
   - '&7&oAlat'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Memungkinkan ayam memproduksi sumber daya.'
-  name: '&eRuang Eksitasi'
+  name: 'Ruang Eksitasi'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Memungkinkan ayam memproduksi sumber daya lebih cepat.'
-  name: '&eRuang Eksitasi Terpacu'
+  name: 'Ruang Eksitasi Terpacu'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Memungkinkan ayam memproduksi sumber daya jauh lebih cepat.'
-  name: '&eRuang Eksitasi Pamungkas'
+  name: 'Ruang Eksitasi Pamungkas'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Menentukan genotipe seekor ayam.'
-  name: '&ePengurut Genetik'
+  name: 'Pengurut Genetik'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Dapat membesarkan anak ayam dengan benih gandum.'
-  name: '&eRuang Pertumbuhan'
+  name: 'Ruang Pertumbuhan'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Berisi lava.'
-  name: '&cTelur Lava'
+  name: 'Telur Lava'
   type:
   - '&7&oSumber Daya'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Seekor ayam yang dibuat portabel.'
-  name: '&bAyam Saku'
+  name: 'Ayam Saku'
   type:
   - '&7&oSumber Daya'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Dapat menyimpan ayam.'
-  name: '&eKandang Pribadi'
+  name: 'Kandang Pribadi'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Dapat menyembuhkan ayam.'
-  name: '&eRuang Pemulihan'
+  name: 'Ruang Pemulihan'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Berisi air.'
-  name: '&9Telur Air'
+  name: 'Telur Air'
   type:
   - '&7&oSumber Daya'
   usage:

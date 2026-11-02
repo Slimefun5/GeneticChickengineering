@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Čini kokoš prijenosnom.'
-  name: '&aMreža za kokoši'
+  name: 'Mreža za kokoši'
   type:
   - '&7&oAlat'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Omogućuje kokošima da proizvode resurse.'
-  name: '&eKomora za pobuđivanje'
+  name: 'Komora za pobuđivanje'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Omogućuje kokošima da brže proizvode resurse.'
-  name: '&ePojačana komora za pobuđivanje'
+  name: 'Pojačana komora za pobuđivanje'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Omogućuje kokošima da mnogo brže proizvode resurse.'
-  name: '&eKonačna komora za pobuđivanje'
+  name: 'Konačna komora za pobuđivanje'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Utvrđuje genotip kokoši.'
-  name: '&eGenetski sekvencer'
+  name: 'Genetski sekvencer'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Može odgajati piliće sjemenjem pšenice.'
-  name: '&eKomora za rast'
+  name: 'Komora za rast'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Sadrži lavu.'
-  name: '&cJaje lave'
+  name: 'Jaje lave'
   type:
   - '&7&oResurs'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Kokoš pretvorena u prijenosnu.'
-  name: '&bDžepna kokoš'
+  name: 'Džepna kokoš'
   type:
   - '&7&oResurs'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Može pohraniti kokoši.'
-  name: '&ePrivatni kokošinjac'
+  name: 'Privatni kokošinjac'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Može liječiti kokoši.'
-  name: '&eKomora za oporavak'
+  name: 'Komora za oporavak'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Sadrži vodu.'
-  name: '&9Vodeno jaje'
+  name: 'Vodeno jaje'
   type:
   - '&7&oResurs'
   usage:

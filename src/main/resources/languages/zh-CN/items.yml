@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7让鸡可以随身携带。'
-  name: '&a捕鸡网'
+  name: '捕鸡网'
   type:
   - '&7&o工具'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7使鸡能够生产资源。'
-  name: '&e激发室'
+  name: '激发室'
   stats:
   - '&8⇨ &e⚡ &710 J/秒'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7使鸡能够更快地生产资源。'
-  name: '&e强化激发室'
+  name: '强化激发室'
   stats:
   - '&8⇨ &e⚡ &715 J/秒'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7使鸡以极快的速度生产资源。'
-  name: '&e终极激发室'
+  name: '终极激发室'
   stats:
   - '&8⇨ &e⚡ &7100 J/秒'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7测定鸡的基因型。'
-  name: '&e基因测序仪'
+  name: '基因测序仪'
   stats:
   - '&8⇨ &e⚡ &76 J/秒'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7可以用小麦种子养大小鸡。'
-  name: '&e生长室'
+  name: '生长室'
   stats:
   - '&8⇨ &e⚡ &720 J/秒'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7内含熔岩。'
-  name: '&c熔岩蛋'
+  name: '熔岩蛋'
   type:
   - '&7&o资源'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7一只可以随身携带的鸡。'
-  name: '&b口袋鸡'
+  name: '口袋鸡'
   type:
   - '&7&o资源'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7可以存储鸡。'
-  name: '&e私人鸡舍'
+  name: '私人鸡舍'
   stats:
   - '&8⇨ &e⚡ &72 J/秒'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7可以治疗鸡。'
-  name: '&e恢复室'
+  name: '恢复室'
   stats:
   - '&8⇨ &e⚡ &74 J/秒'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7内含水。'
-  name: '&9水蛋'
+  name: '水蛋'
   type:
   - '&7&o资源'
   usage:

@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Робіць курыцу партатыўнай.'
-  name: '&aСачок для курэй'
+  name: 'Сачок для курэй'
   type:
   - '&7&oІнструмент'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Дазваляе курам вырабляць рэсурсы.'
-  name: '&eКамера ўзбуджэння'
+  name: 'Камера ўзбуджэння'
   stats:
   - '&8⇨ &e⚡ &710 Дж/с'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Дазваляе курам вырабляць рэсурсы хутчэй.'
-  name: '&eУзмоцненая камера ўзбуджэння'
+  name: 'Узмоцненая камера ўзбуджэння'
   stats:
   - '&8⇨ &e⚡ &715 Дж/с'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Дазваляе курам вырабляць рэсурсы значна хутчэй.'
-  name: '&eГранічная камера ўзбуджэння'
+  name: 'Гранічная камера ўзбуджэння'
   stats:
   - '&8⇨ &e⚡ &7100 Дж/с'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Вызначае генатып курыцы.'
-  name: '&eГенетычны сэквенатар'
+  name: 'Генетычны сэквенатар'
   stats:
   - '&8⇨ &e⚡ &76 Дж/с'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Можа расціць куранят пшанічным насеннем.'
-  name: '&eКамера росту'
+  name: 'Камера росту'
   stats:
   - '&8⇨ &e⚡ &720 Дж/с'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Змяшчае лаву.'
-  name: '&cЛававае яйка'
+  name: 'Лававае яйка'
   type:
   - '&7&oРэсурс'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Курыца, зробленая партатыўнай.'
-  name: '&bКішэнная курыца'
+  name: 'Кішэнная курыца'
   type:
   - '&7&oРэсурс'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Можа захоўваць курэй.'
-  name: '&eПрыватны курнік'
+  name: 'Прыватны курнік'
   stats:
   - '&8⇨ &e⚡ &72 Дж/с'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Можа лячыць курэй.'
-  name: '&eКамера аднаўлення'
+  name: 'Камера аднаўлення'
   stats:
   - '&8⇨ &e⚡ &74 Дж/с'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Змяшчае ваду.'
-  name: '&9Воднае яйка'
+  name: 'Воднае яйка'
   type:
   - '&7&oРэсурс'
   usage:

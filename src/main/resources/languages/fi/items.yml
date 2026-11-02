@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Tekee kanasta kannettavan.'
-  name: '&aKanahaavi'
+  name: 'Kanahaavi'
   type:
   - '&7&oTyökalu'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Antaa kanojen tuottaa resursseja.'
-  name: '&eVirityskammio'
+  name: 'Virityskammio'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Antaa kanojen tuottaa resursseja nopeammin.'
-  name: '&eTehostettu virityskammio'
+  name: 'Tehostettu virityskammio'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Antaa kanojen tuottaa resursseja paljon nopeammin.'
-  name: '&eÄärimmäinen virityskammio'
+  name: 'Äärimmäinen virityskammio'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Määrittää kanan genotyypin.'
-  name: '&eGeneettinen sekvensoija'
+  name: 'Geneettinen sekvensoija'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Voi kasvattaa kananpoikia vehnänsiemenillä.'
-  name: '&eKasvukammio'
+  name: 'Kasvukammio'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Sisältää laavaa.'
-  name: '&cLaavamuna'
+  name: 'Laavamuna'
   type:
   - '&7&oResurssi'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Kana, josta on tehty kannettava.'
-  name: '&bTaskukana'
+  name: 'Taskukana'
   type:
   - '&7&oResurssi'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Voi varastoida kanoja.'
-  name: '&eYksityinen kanala'
+  name: 'Yksityinen kanala'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Voi parantaa kanoja.'
-  name: '&ePalautuskammio'
+  name: 'Palautuskammio'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Sisältää vettä.'
-  name: '&9Vesimuna'
+  name: 'Vesimuna'
   type:
   - '&7&oResurssi'
   usage:

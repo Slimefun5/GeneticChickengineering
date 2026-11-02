@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Macht ein Huhn tragbar.'
-  name: '&aHühnernetz'
+  name: 'Hühnernetz'
   type:
   - '&7&oWerkzeug'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Ermöglicht Hühnern, Ressourcen zu produzieren.'
-  name: '&eAnregungskammer'
+  name: 'Anregungskammer'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Ermöglicht Hühnern, Ressourcen schneller zu produzieren.'
-  name: '&eVerstärkte Anregungskammer'
+  name: 'Verstärkte Anregungskammer'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Ermöglicht Hühnern, Ressourcen viel schneller zu produzieren.'
-  name: '&eUltimative Anregungskammer'
+  name: 'Ultimative Anregungskammer'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Bestimmt den Genotyp eines Huhns.'
-  name: '&eGenetischer Sequenzierer'
+  name: 'Genetischer Sequenzierer'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Kann Küken mit Weizensamen aufziehen.'
-  name: '&eWachstumskammer'
+  name: 'Wachstumskammer'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Enthält Lava.'
-  name: '&cLavaei'
+  name: 'Lavaei'
   type:
   - '&7&oRohstoff'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Ein Huhn, tragbar gemacht.'
-  name: '&bTaschenhuhn'
+  name: 'Taschenhuhn'
   type:
   - '&7&oRohstoff'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Kann Hühner aufbewahren.'
-  name: '&ePrivater Hühnerstall'
+  name: 'Privater Hühnerstall'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Kann Hühner heilen.'
-  name: '&eWiederherstellungskammer'
+  name: 'Wiederherstellungskammer'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Enthält Wasser.'
-  name: '&9Wasserei'
+  name: 'Wasserei'
   type:
   - '&7&oRohstoff'
   usage:

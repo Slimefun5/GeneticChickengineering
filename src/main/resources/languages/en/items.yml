@@ -4,7 +4,7 @@
 # runtime in Java (ChickenUtils) and are intentionally NOT listed here.
 
 POCKET_CHICKEN:
-  name: "&bPocket Chicken"
+  name: 'Pocket Chicken'
   type:
     - "&7&oResource"
   description:
@@ -13,7 +13,7 @@ POCKET_CHICKEN:
     - "&7Right Click on a block to release the chicken."
 
 CHICKEN_NET:
-  name: "&aChicken Net"
+  name: 'Chicken Net'
   type:
     - "&7&oTool"
   description:
@@ -22,7 +22,7 @@ CHICKEN_NET:
     - "&eRight Click&7 to use"
 
 WATER_EGG:
-  name: "&9Water Egg"
+  name: 'Water Egg'
   type:
     - "&7&oResource"
   description:
@@ -31,7 +31,7 @@ WATER_EGG:
     - "&eRight Click&7 to use"
 
 LAVA_EGG:
-  name: "&cLava Egg"
+  name: 'Lava Egg'
   type:
     - "&7&oResource"
   description:
@@ -40,7 +40,7 @@ LAVA_EGG:
     - "&eRight Click&7 to use"
 
 GENETIC_SEQUENCER:
-  name: "&eGenetic Sequencer"
+  name: 'Genetic Sequencer'
   type:
     - "&7&oMachine"
   description:
@@ -49,7 +49,7 @@ GENETIC_SEQUENCER:
     - "&8⇨ &e⚡ &76 J/s"
 
 EXCITATION_CHAMBER:
-  name: "&eExcitation Chamber"
+  name: 'Excitation Chamber'
   type:
     - "&7&oMachine"
   description:
@@ -58,7 +58,7 @@ EXCITATION_CHAMBER:
     - "&8⇨ &e⚡ &710 J/s"
 
 EXCITATION_CHAMBER_2:
-  name: "&eBoosted Excitation Chamber"
+  name: 'Boosted Excitation Chamber'
   type:
     - "&7&oMachine"
   description:
@@ -67,7 +67,7 @@ EXCITATION_CHAMBER_2:
     - "&8⇨ &e⚡ &715 J/s"
 
 EXCITATION_CHAMBER_3:
-  name: "&eUltimate Excitation Chamber"
+  name: 'Ultimate Excitation Chamber'
   type:
     - "&7&oMachine"
   description:
@@ -76,7 +76,7 @@ EXCITATION_CHAMBER_3:
     - "&8⇨ &e⚡ &7100 J/s"
 
 PRIVATE_COOP:
-  name: "&ePrivate Coop"
+  name: 'Private Coop'
   type:
     - "&7&oMachine"
   description:
@@ -85,7 +85,7 @@ PRIVATE_COOP:
     - "&8⇨ &e⚡ &72 J/s"
 
 RESTORATION_CHAMBER:
-  name: "&eRestoration Chamber"
+  name: 'Restoration Chamber'
   type:
     - "&7&oMachine"
   description:
@@ -94,7 +94,7 @@ RESTORATION_CHAMBER:
     - "&8⇨ &e⚡ &74 J/s"
 
 GROWTH_CHAMBER:
-  name: "&eGrowth Chamber"
+  name: 'Growth Chamber'
   type:
     - "&7&oMachine"
   description:

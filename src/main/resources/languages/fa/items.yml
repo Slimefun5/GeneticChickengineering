@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7مرغ را قابل‌حمل می‌کند.'
-  name: '&aتور مرغ'
+  name: 'تور مرغ'
   type:
   - '&7&oابزار'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7به مرغ‌ها امکان تولید منابع را می‌دهد.'
-  name: '&eمحفظه تحریک'
+  name: 'محفظه تحریک'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7به مرغ‌ها امکان تولید سریع‌تر منابع را می‌دهد.'
-  name: '&eمحفظه تحریک تقویت‌شده'
+  name: 'محفظه تحریک تقویت‌شده'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7به مرغ‌ها امکان تولید بسیار سریع‌تر منابع را می‌دهد.'
-  name: '&eمحفظه تحریک نهایی'
+  name: 'محفظه تحریک نهایی'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7ژن‌نمود مرغ را تعیین می‌کند.'
-  name: '&eتوالی‌یاب ژنتیکی'
+  name: 'توالی‌یاب ژنتیکی'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7می‌تواند جوجه‌ها را با دانه‌های گندم بزرگ کند.'
-  name: '&eمحفظه رشد'
+  name: 'محفظه رشد'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7شامل گدازه است.'
-  name: '&cتخم گدازه'
+  name: 'تخم گدازه'
   type:
   - '&7&oمنبع'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7مرغی که قابل‌حمل شده است.'
-  name: '&bمرغ جیبی'
+  name: 'مرغ جیبی'
   type:
   - '&7&oمنبع'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7می‌تواند مرغ‌ها را ذخیره کند.'
-  name: '&eمرغدانی خصوصی'
+  name: 'مرغدانی خصوصی'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7می‌تواند مرغ‌ها را درمان کند.'
-  name: '&eمحفظه بازیابی'
+  name: 'محفظه بازیابی'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7شامل آب است.'
-  name: '&9تخم آب'
+  name: 'تخم آب'
   type:
   - '&7&oمنبع'
   usage:

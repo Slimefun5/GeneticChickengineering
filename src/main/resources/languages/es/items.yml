@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Hace portátil a un pollo.'
-  name: '&aRed para Pollos'
+  name: 'Red para Pollos'
   type:
   - '&7&oHerramienta'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Permite a los pollos producir recursos.'
-  name: '&eCámara de Excitación'
+  name: 'Cámara de Excitación'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Permite a los pollos producir recursos más rápido.'
-  name: '&eCámara de Excitación Potenciada'
+  name: 'Cámara de Excitación Potenciada'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Permite a los pollos producir recursos mucho más rápido.'
-  name: '&eCámara de Excitación Definitiva'
+  name: 'Cámara de Excitación Definitiva'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Determina el genotipo de un pollo.'
-  name: '&eSecuenciador Genético'
+  name: 'Secuenciador Genético'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Puede criar pollitos con semillas de trigo.'
-  name: '&eCámara de Crecimiento'
+  name: 'Cámara de Crecimiento'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Contiene lava.'
-  name: '&cHuevo de Lava'
+  name: 'Huevo de Lava'
   type:
   - '&7&oRecurso'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Un pollo, hecho portátil.'
-  name: '&bPollo de Bolsillo'
+  name: 'Pollo de Bolsillo'
   type:
   - '&7&oRecurso'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Puede almacenar pollos.'
-  name: '&eGallinero Privado'
+  name: 'Gallinero Privado'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Puede curar pollos.'
-  name: '&eCámara de Restauración'
+  name: 'Cámara de Restauración'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Contiene agua.'
-  name: '&9Huevo de Agua'
+  name: 'Huevo de Agua'
   type:
   - '&7&oRecurso'
   usage:

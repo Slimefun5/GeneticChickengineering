@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Face un pui portabil.'
-  name: '&aPlasă de Pui'
+  name: 'Plasă de Pui'
   type:
   - '&7&oUnealtă'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Permite puilor să producă resurse.'
-  name: '&eCameră de Excitație'
+  name: 'Cameră de Excitație'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Permite puilor să producă resurse mai repede.'
-  name: '&eCameră de Excitație Amplificată'
+  name: 'Cameră de Excitație Amplificată'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Permite puilor să producă resurse mult mai repede.'
-  name: '&eCameră de Excitație Supremă'
+  name: 'Cameră de Excitație Supremă'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Determină genotipul unui pui.'
-  name: '&eSecvențiator Genetic'
+  name: 'Secvențiator Genetic'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Poate crește puii mici cu semințe de grâu.'
-  name: '&eCameră de Creștere'
+  name: 'Cameră de Creștere'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Conține lavă.'
-  name: '&cOu de Lavă'
+  name: 'Ou de Lavă'
   type:
   - '&7&oResursă'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Un pui, făcut portabil.'
-  name: '&bPui de Buzunar'
+  name: 'Pui de Buzunar'
   type:
   - '&7&oResursă'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Poate stoca pui.'
-  name: '&eCoteț Privat'
+  name: 'Coteț Privat'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Poate vindeca puii.'
-  name: '&eCameră de Refacere'
+  name: 'Cameră de Refacere'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Conține apă.'
-  name: '&9Ou de Apă'
+  name: 'Ou de Apă'
   type:
   - '&7&oResursă'
   usage:

@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Hordozhatóvá tesz egy csirkét.'
-  name: '&aCsirkeháló'
+  name: 'Csirkeháló'
   type:
   - '&7&oEszköz'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Lehetővé teszi, hogy a csirkék nyersanyagokat termeljenek.'
-  name: '&eGerjesztő Kamra'
+  name: 'Gerjesztő Kamra'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Lehetővé teszi, hogy a csirkék gyorsabban termeljenek nyersanyagokat.'
-  name: '&eFelerősített Gerjesztő Kamra'
+  name: 'Felerősített Gerjesztő Kamra'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Lehetővé teszi, hogy a csirkék sokkal gyorsabban termeljenek nyersanyagokat.'
-  name: '&eVégső Gerjesztő Kamra'
+  name: 'Végső Gerjesztő Kamra'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Meghatározza egy csirke genotípusát.'
-  name: '&eGenetikai Szekvenátor'
+  name: 'Genetikai Szekvenátor'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Kiscsirkéket tud felnevelni búzamaggal.'
-  name: '&eNövekedési Kamra'
+  name: 'Növekedési Kamra'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Lávát tartalmaz.'
-  name: '&cLávás Tojás'
+  name: 'Lávás Tojás'
   type:
   - '&7&oNyersanyag'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Egy csirke, hordozhatóvá téve.'
-  name: '&bZsebcsirke'
+  name: 'Zsebcsirke'
   type:
   - '&7&oNyersanyag'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Csirkéket tud tárolni.'
-  name: '&ePrivát Csirkeól'
+  name: 'Privát Csirkeól'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Csirkéket tud gyógyítani.'
-  name: '&eHelyreállító Kamra'
+  name: 'Helyreállító Kamra'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Vizet tartalmaz.'
-  name: '&9Vizes Tojás'
+  name: 'Vizes Tojás'
   type:
   - '&7&oNyersanyag'
   usage:

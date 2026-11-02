@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Gjør en kylling bærbar.'
-  name: '&aKyllingnett'
+  name: 'Kyllingnett'
   type:
   - '&7&oVerktøy'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Lar kyllinger produsere ressurser.'
-  name: '&eEksitasjonskammer'
+  name: 'Eksitasjonskammer'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Lar kyllinger produsere ressurser raskere.'
-  name: '&eForsterket eksitasjonskammer'
+  name: 'Forsterket eksitasjonskammer'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Lar kyllinger produsere ressurser mye raskere.'
-  name: '&eUltimat eksitasjonskammer'
+  name: 'Ultimat eksitasjonskammer'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Bestemmer genotypen til en kylling.'
-  name: '&eGenetisk sekvenserer'
+  name: 'Genetisk sekvenserer'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Kan fostre opp kyllingunger med hvetefrø.'
-  name: '&eVekstkammer'
+  name: 'Vekstkammer'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Inneholder lava.'
-  name: '&cLavaegg'
+  name: 'Lavaegg'
   type:
   - '&7&oRessurs'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7En kylling, gjort bærbar.'
-  name: '&bLommekylling'
+  name: 'Lommekylling'
   type:
   - '&7&oRessurs'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Kan lagre kyllinger.'
-  name: '&ePrivat hønsehus'
+  name: 'Privat hønsehus'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Kan helbrede kyllinger.'
-  name: '&eGjenopprettingskammer'
+  name: 'Gjenopprettingskammer'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Inneholder vann.'
-  name: '&9Vannegg'
+  name: 'Vannegg'
   type:
   - '&7&oRessurs'
   usage:

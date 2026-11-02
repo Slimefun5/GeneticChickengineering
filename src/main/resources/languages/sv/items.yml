@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Gör en kyckling bärbar.'
-  name: '&aKycklingnät'
+  name: 'Kycklingnät'
   type:
   - '&7&oVerktyg'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Låter kycklingar producera resurser.'
-  name: '&eExcitationskammare'
+  name: 'Excitationskammare'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Låter kycklingar producera resurser snabbare.'
-  name: '&eFörstärkt excitationskammare'
+  name: 'Förstärkt excitationskammare'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Låter kycklingar producera resurser mycket snabbare.'
-  name: '&eUltimat excitationskammare'
+  name: 'Ultimat excitationskammare'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Fastställer en kycklings genotyp.'
-  name: '&eGenetisk sekvenserare'
+  name: 'Genetisk sekvenserare'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Kan föda upp kycklingungar med vetefrön.'
-  name: '&eTillväxtkammare'
+  name: 'Tillväxtkammare'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Innehåller lava.'
-  name: '&cLavaägg'
+  name: 'Lavaägg'
   type:
   - '&7&oRåmaterial'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7En kyckling, gjord bärbar.'
-  name: '&bFickkyckling'
+  name: 'Fickkyckling'
   type:
   - '&7&oRåmaterial'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Kan lagra kycklingar.'
-  name: '&ePrivat hönshus'
+  name: 'Privat hönshus'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Kan läka kycklingar.'
-  name: '&eÅterställningskammare'
+  name: 'Återställningskammare'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Innehåller vatten.'
-  name: '&9Vattenägg'
+  name: 'Vattenägg'
   type:
   - '&7&oRåmaterial'
   usage:

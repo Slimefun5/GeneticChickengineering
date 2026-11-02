@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Zmení kura na prenosný predmet.'
-  name: '&aSieťka na kury'
+  name: 'Sieťka na kury'
   type:
   - '&7&oNástroj'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Umožňuje kurám produkovať suroviny.'
-  name: '&eBudiaca komora'
+  name: 'Budiaca komora'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Umožňuje kurám produkovať suroviny väčšou rýchlosťou.'
-  name: '&eZosilnená budiaca komora'
+  name: 'Zosilnená budiaca komora'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Umožňuje kurám produkovať suroviny oveľa rýchlejšie.'
-  name: '&eNajvyššia budiaca komora'
+  name: 'Najvyššia budiaca komora'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Určuje genotyp kury.'
-  name: '&eGenetický sekvenátor'
+  name: 'Genetický sekvenátor'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Kŕmi kuriatka pšeničnými semenami a dáva im rásť.'
-  name: '&eRastová komora'
+  name: 'Rastová komora'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Obsahuje lávu.'
-  name: '&cLávové vajce'
+  name: 'Lávové vajce'
   type:
   - '&7&oSurovina'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Kura, ktoré môžeš nosiť so sebou.'
-  name: '&bVreckové kura'
+  name: 'Vreckové kura'
   type:
   - '&7&oSurovina'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Dokáže uchovávať kury.'
-  name: '&eSúkromný kurník'
+  name: 'Súkromný kurník'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Dopĺňa kurám zdravie.'
-  name: '&eLiečebná komora'
+  name: 'Liečebná komora'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Obsahuje vodu.'
-  name: '&9Vodné vajce'
+  name: 'Vodné vajce'
   type:
   - '&7&oSurovina'
   usage:

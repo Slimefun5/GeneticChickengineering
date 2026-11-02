@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Giúp mang theo một con gà.'
-  name: '&aLưới bắt Gà'
+  name: 'Lưới bắt Gà'
   type:
   - '&7&oDụng Cụ'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Cho phép gà sản xuất tài nguyên.'
-  name: '&eBuồng Kích thích'
+  name: 'Buồng Kích thích'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Cho phép gà sản xuất tài nguyên nhanh hơn.'
-  name: '&eBuồng Kích thích Tăng cường'
+  name: 'Buồng Kích thích Tăng cường'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Cho phép gà sản xuất tài nguyên nhanh hơn rất nhiều.'
-  name: '&eBuồng Kích thích Cực đại'
+  name: 'Buồng Kích thích Cực đại'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Xác định kiểu gen của một con gà.'
-  name: '&eMáy Giải trình tự Gen'
+  name: 'Máy Giải trình tự Gen'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Có thể nuôi gà con bằng hạt lúa mì.'
-  name: '&eBuồng Tăng trưởng'
+  name: 'Buồng Tăng trưởng'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Chứa dung nham.'
-  name: '&cTrứng Dung nham'
+  name: 'Trứng Dung nham'
   type:
   - '&7&oTài Nguyên'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Một con gà có thể mang theo người.'
-  name: '&bGà Bỏ túi'
+  name: 'Gà Bỏ túi'
   type:
   - '&7&oTài Nguyên'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Có thể lưu trữ gà.'
-  name: '&eChuồng Riêng'
+  name: 'Chuồng Riêng'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Có thể chữa lành cho gà.'
-  name: '&eBuồng Hồi phục'
+  name: 'Buồng Hồi phục'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Chứa nước.'
-  name: '&9Trứng Nước'
+  name: 'Trứng Nước'
   type:
   - '&7&oTài Nguyên'
   usage:

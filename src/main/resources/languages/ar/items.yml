@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7تجعل الدجاجة قابلة للحمل.'
-  name: '&aشبكة الدجاج'
+  name: 'شبكة الدجاج'
   type:
   - '&7&oأداة'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7تمكّن الدجاج من إنتاج الموارد.'
-  name: '&eحجرة إثارة'
+  name: 'حجرة إثارة'
   stats:
   - '&8⇨ &e⚡ &710 جول/ث'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7تمكّن الدجاج من إنتاج الموارد أسرع.'
-  name: '&eحجرة إثارة معزّزة'
+  name: 'حجرة إثارة معزّزة'
   stats:
   - '&8⇨ &e⚡ &715 جول/ث'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7تمكّن الدجاج من إنتاج الموارد أسرع بكثير.'
-  name: '&eحجرة إثارة نهائية'
+  name: 'حجرة إثارة نهائية'
   stats:
   - '&8⇨ &e⚡ &7100 جول/ث'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7يحدّد النمط الجيني للدجاجة.'
-  name: '&eمُسلسِل جيني'
+  name: 'مُسلسِل جيني'
   stats:
   - '&8⇨ &e⚡ &76 جول/ث'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7يمكنها تربية الصيصان ببذور القمح.'
-  name: '&eحجرة النمو'
+  name: 'حجرة النمو'
   stats:
   - '&8⇨ &e⚡ &720 جول/ث'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7تحتوي على حمم.'
-  name: '&cبيضة حمم'
+  name: 'بيضة حمم'
   type:
   - '&7&oمورد'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7دجاجة صارت قابلة للحمل.'
-  name: '&bدجاجة الجيب'
+  name: 'دجاجة الجيب'
   type:
   - '&7&oمورد'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7يمكنه تخزين الدجاج.'
-  name: '&eقن خاص'
+  name: 'قن خاص'
   stats:
   - '&8⇨ &e⚡ &72 جول/ث'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7يمكنها شفاء الدجاج.'
-  name: '&eحجرة استشفاء'
+  name: 'حجرة استشفاء'
   stats:
   - '&8⇨ &e⚡ &74 جول/ث'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7تحتوي على ماء.'
-  name: '&9بيضة ماء'
+  name: 'بيضة ماء'
   type:
   - '&7&oمورد'
   usage:

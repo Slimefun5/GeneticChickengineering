@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Го прави пилето преносно.'
-  name: '&aМрежа за пилиња'
+  name: 'Мрежа за пилиња'
   type:
   - '&7&oАлатка'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Им овозможува на пилињата да произведуваат ресурси.'
-  name: '&eКомора за возбудување'
+  name: 'Комора за возбудување'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Им овозможува на пилињата побрзо да произведуваат ресурси.'
-  name: '&eЗасилена комора за возбудување'
+  name: 'Засилена комора за возбудување'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Им овозможува на пилињата многу побрзо да произведуваат ресурси.'
-  name: '&eКрајна комора за возбудување'
+  name: 'Крајна комора за возбудување'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Го одредува генотипот на пилето.'
-  name: '&eГенетски секвенцер'
+  name: 'Генетски секвенцер'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Може да одгледува пилиња со семе од пченица.'
-  name: '&eКомора за раст'
+  name: 'Комора за раст'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Содржи лава.'
-  name: '&cЛавино јајце'
+  name: 'Лавино јајце'
   type:
   - '&7&oРесурс'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Пиле, направено преносно.'
-  name: '&bЏебно пиле'
+  name: 'Џебно пиле'
   type:
   - '&7&oРесурс'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Може да складира пилиња.'
-  name: '&eПриватен кокошарник'
+  name: 'Приватен кокошарник'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Може да лекува пилиња.'
-  name: '&eКомора за закрепнување'
+  name: 'Комора за закрепнување'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Содржи вода.'
-  name: '&9Водно јајце'
+  name: 'Водно јајце'
   type:
   - '&7&oРесурс'
   usage:

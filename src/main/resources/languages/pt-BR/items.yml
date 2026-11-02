@@ -1,7 +1,7 @@
 CHICKEN_NET:
   description:
   - '&7Torna um frango portátil.'
-  name: '&aRede de Frango'
+  name: 'Rede de Frango'
   type:
   - '&7&oFerramenta'
   usage:
@@ -9,7 +9,7 @@ CHICKEN_NET:
 EXCITATION_CHAMBER:
   description:
   - '&7Permite que frangos produzam recursos.'
-  name: '&eCâmara de Excitação'
+  name: 'Câmara de Excitação'
   stats:
   - '&8⇨ &e⚡ &710 J/s'
   type:
@@ -17,7 +17,7 @@ EXCITATION_CHAMBER:
 EXCITATION_CHAMBER_2:
   description:
   - '&7Permite que frangos produzam recursos mais rápido.'
-  name: '&eCâmara de Excitação Turbinada'
+  name: 'Câmara de Excitação Turbinada'
   stats:
   - '&8⇨ &e⚡ &715 J/s'
   type:
@@ -25,7 +25,7 @@ EXCITATION_CHAMBER_2:
 EXCITATION_CHAMBER_3:
   description:
   - '&7Permite que frangos produzam recursos muito mais rápido.'
-  name: '&eCâmara de Excitação Definitiva'
+  name: 'Câmara de Excitação Definitiva'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   type:
@@ -33,7 +33,7 @@ EXCITATION_CHAMBER_3:
 GENETIC_SEQUENCER:
   description:
   - '&7Determina o genótipo de um frango.'
-  name: '&eSequenciador Genético'
+  name: 'Sequenciador Genético'
   stats:
   - '&8⇨ &e⚡ &76 J/s'
   type:
@@ -41,7 +41,7 @@ GENETIC_SEQUENCER:
 GROWTH_CHAMBER:
   description:
   - '&7Pode criar pintinhos com sementes de trigo.'
-  name: '&eCâmara de Crescimento'
+  name: 'Câmara de Crescimento'
   stats:
   - '&8⇨ &e⚡ &720 J/s'
   type:
@@ -49,7 +49,7 @@ GROWTH_CHAMBER:
 LAVA_EGG:
   description:
   - '&7Contém lava.'
-  name: '&cOvo de Lava'
+  name: 'Ovo de Lava'
   type:
   - '&7&oRecurso'
   usage:
@@ -57,7 +57,7 @@ LAVA_EGG:
 POCKET_CHICKEN:
   description:
   - '&7Um frango, tornado portátil.'
-  name: '&bFrango de Bolso'
+  name: 'Frango de Bolso'
   type:
   - '&7&oRecurso'
   usage:
@@ -65,7 +65,7 @@ POCKET_CHICKEN:
 PRIVATE_COOP:
   description:
   - '&7Pode armazenar frangos.'
-  name: '&eGalinheiro Privado'
+  name: 'Galinheiro Privado'
   stats:
   - '&8⇨ &e⚡ &72 J/s'
   type:
@@ -73,7 +73,7 @@ PRIVATE_COOP:
 RESTORATION_CHAMBER:
   description:
   - '&7Pode curar frangos.'
-  name: '&eCâmara de Restauração'
+  name: 'Câmara de Restauração'
   stats:
   - '&8⇨ &e⚡ &74 J/s'
   type:
@@ -81,7 +81,7 @@ RESTORATION_CHAMBER:
 WATER_EGG:
   description:
   - '&7Contém água.'
-  name: '&9Ovo de Água'
+  name: 'Ovo de Água'
   type:
   - '&7&oRecurso'
   usage:
