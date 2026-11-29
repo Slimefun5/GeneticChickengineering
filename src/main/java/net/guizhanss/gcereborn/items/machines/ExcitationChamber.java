@@ -15,7 +15,6 @@ import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.core.machines.MachineProcessor;
 import io.github.thebusybiscuit.slimefun5.implementation.operations.CraftingOperation;
 import io.github.thebusybiscuit.slimefun5.libraries.dough.inventory.InvUtils;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
 import io.github.thebusybiscuit.slimefun5.utils.ChestMenuUtils;
 
 import me.mrCookieSlime.Slimefun.Objects.SlimefunItem.abstractItems.MachineRecipe;
@@ -147,7 +146,7 @@ public class ExcitationChamber extends AbstractMachine {
                 }
                 ChickenUtils.possiblyHarm(chicken);
                 if (ChickenUtils.getHealth(chicken) <= 0d) {
-                    ItemUtils.consumeItem(chicken, false);
+                    menu.consumeItem(slot);
                     GeneticChickengineering.getScheduler().run(() ->
                         CompatUtils.playSound(menu.getLocation(), "ENTITY_CHICKEN_DEATH", 1f, 1f)
                     );

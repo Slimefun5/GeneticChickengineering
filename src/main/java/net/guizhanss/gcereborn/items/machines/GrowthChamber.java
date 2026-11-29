@@ -13,7 +13,6 @@ import io.github.thebusybiscuit.slimefun5.api.items.ItemGroup;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.libraries.dough.inventory.InvUtils;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
 import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
 
 import me.mrCookieSlime.Slimefun.Objects.SlimefunItem.abstractItems.MachineRecipe;
@@ -43,6 +42,8 @@ public class GrowthChamber extends AbstractMachine {
         ConfigurationService config = GeneticChickengineering.getConfigService();
         ItemStack chicken = null;
         ItemStack seed = null;
+        int chickenSlot = -1;
+        int seedSlot = -1;
         for (int slot : getInputSlots()) {
             ItemStack item = menu.getItemInSlot(slot);
 
@@ -52,8 +53,10 @@ public class GrowthChamber extends AbstractMachine {
 
             if (ChickenUtils.isPocketChicken(item) && !ChickenUtils.isAdult(item)) {
                 chicken = item;
+                chickenSlot = slot;
             } else if (ChickenUtils.isFood(item) && item.getAmount() == item.getMaxStackSize()) {
                 seed = item;
+                seedSlot = slot;
             }
         }
 
@@ -79,8 +82,8 @@ public class GrowthChamber extends AbstractMachine {
         if (!InvUtils.fitAll(menu.toInventory(), recipe.getOutput(), getOutputSlots())) {
             return null;
         }
-        ItemUtils.consumeItem(chicken, false);
-        ItemUtils.consumeItem(seed, seed.getMaxStackSize(), false);
+        menu.consumeItem(chickenSlot);
+        menu.consumeItem(seedSlot, seed.getMaxStackSize());
         return recipe;
     }
 }

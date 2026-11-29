@@ -18,7 +18,6 @@ import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.core.machines.MachineProcessor;
 import io.github.thebusybiscuit.slimefun5.implementation.operations.CraftingOperation;
 import io.github.thebusybiscuit.slimefun5.libraries.dough.inventory.InvUtils;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
 
 import me.mrCookieSlime.Slimefun.Objects.SlimefunItem.abstractItems.MachineRecipe;
 import me.mrCookieSlime.Slimefun.api.BlockStorage;
@@ -55,7 +54,7 @@ public class PrivateCoop extends AbstractMachine {
             }
             BlockMenu inv = BlockStorage.getInventory(b);
             // Check if parent chickens have been removed
-            if (this.getParents(inv).size() != 2) {
+            if (this.getParentSlots(inv).size() != 2) {
                 processor.endOperation(b);
                 inv.replaceExistingItem(INFO_SLOT, GuiItems.BLACK_PANE);
             }
@@ -63,28 +62,32 @@ public class PrivateCoop extends AbstractMachine {
     }
 
     @Nonnull
-    private List<ItemStack> getParents(@Nonnull BlockMenu inv) {
-        List<ItemStack> parents = new LinkedList<>();
+    private List<Integer> getParentSlots(@Nonnull BlockMenu inv) {
+        List<Integer> parentSlots = new LinkedList<>();
         for (int slot : getInputSlots()) {
             ItemStack parent = inv.getItemInSlot(slot);
             if (parent == null) {
                 // A missing slot can never yield two parents - bail early.
-                return parents;
+                return parentSlots;
             }
             if (ChickenUtils.isPocketChicken(parent) && ChickenUtils.isAdult(parent)) {
-                parents.add(parent);
+                parentSlots.add(slot);
             }
         }
-        return parents;
+        return parentSlots;
     }
 
     @Override
     @Nullable
     protected MachineRecipe findNextRecipe(@Nonnull BlockMenu menu) {
         ConfigurationService config = GeneticChickengineering.getConfigService();
-        List<ItemStack> parents = getParents(menu);
-        if (parents.size() != 2) {
+        List<Integer> parentSlots = getParentSlots(menu);
+        if (parentSlots.size() != 2) {
             return null;
+        }
+        List<ItemStack> parents = new LinkedList<>();
+        for (int parentSlot : parentSlots) {
+            parents.add(menu.getItemInSlot(parentSlot));
         }
 
         ItemStack baby = ChickenUtils.breed(parents.get(0), parents.get(1));
@@ -105,13 +108,14 @@ public class PrivateCoop extends AbstractMachine {
         }
 
         if (GeneticChickengineering.getConfigService().isPainEnabled()) {
-            for (ItemStack parent : parents) {
+            for (int parentSlot : parentSlots) {
+                ItemStack parent = menu.getItemInSlot(parentSlot);
                 if (!ChickenUtils.survivesPain(parent) && !GeneticChickengineering.getConfigService().isPainDeathEnabled()) {
                     return null;
                 }
                 ChickenUtils.possiblyHarm(parent);
                 if (ChickenUtils.getHealth(parent) <= 0d) {
-                    ItemUtils.consumeItem(parent, false);
+                    menu.consumeItem(parentSlot);
                     CompatUtils.playSound(menu.getLocation(), "ENTITY_CHICKEN_DEATH", 1f, 1f);
                     return null;
                 }

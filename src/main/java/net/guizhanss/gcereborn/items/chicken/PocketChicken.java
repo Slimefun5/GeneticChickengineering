@@ -23,7 +23,7 @@ import io.github.thebusybiscuit.slimefun5.core.attributes.DistinctiveItem;
 import io.github.thebusybiscuit.slimefun5.core.attributes.NotPlaceable;
 import io.github.thebusybiscuit.slimefun5.core.handlers.ItemUseHandler;
 import io.github.thebusybiscuit.slimefun5.implementation.items.SimpleSlimefunItem;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import io.github.thebusybiscuit.slimefun5.utils.compatibility.PdcCompat;
 
 import net.guizhanss.gcereborn.GeneticChickengineering;
@@ -76,7 +76,7 @@ public class PocketChicken extends SimpleSlimefunItem<ItemUseHandler> implements
             PdcCompat.setString(entity, Keys.CHICKEN_DNA, dss);
 
             if (e.getPlayer().getGameMode() != GameMode.CREATIVE) {
-                ItemUtils.consumeItem(e.getItem(), false);
+                InventoryCompat.consumeHeldItem(e.getPlayer(), e.getHand(), 1, false);
             }
 
             if (GeneticChickengineering.getConfigService().isDisplayResources() && dna.isKnown()) {
