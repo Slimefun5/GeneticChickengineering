@@ -103,6 +103,11 @@ public class GeneticChickengineering extends JavaPlugin implements SlimefunAddon
 
     @Override
     public void onEnable() {
+        if (!RequiredSlimefun.isPresent()) {
+            RequiredSlimefun.disable(this);
+            return;
+        }
+
         File datadir = this.getDataFolder();
         if (!datadir.exists()) {
             datadir.mkdirs();
